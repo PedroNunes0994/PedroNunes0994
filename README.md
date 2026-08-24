@@ -2,7 +2,7 @@
 
 ###
 
-<p data-importer="text" align="left">Meu nome é Pedro.</p>
+<p data-importer="text" align="left">Meu nome é Pedro</p>
 
 ###
 
@@ -25,9 +25,5 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
 </div>
-
-###
-
-<img data-importer="snake" src="https://raw.githubusercontent.com/PedroNunes0994/PedroNunes0994/snake-output/snake.svg" alt="Snake animation" />
 
 ###
